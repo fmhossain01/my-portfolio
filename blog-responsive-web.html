@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="IE=edge" http-equiv="X-UA-Compatible" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Responsive Web Development: A Practical Guide | Rakib Hossain</title>
+    <meta name="description" content="How responsive web development works: mobile-first content, flexible layouts, readable typography, responsive images, navigation, performance and testing." />
+    <meta name="author" content="Rakib Hossain" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://rakib-hossain.netlify.app/blog-responsive-web.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Rakib Hossain" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Responsive Web Development: A Practical Guide | Rakib Hossain" />
+    <meta property="og:description" content="How responsive web development works: mobile-first content, flexible layouts, readable typography, responsive images, navigation, performance and testing." />
+    <meta property="og:url" content="https://rakib-hossain.netlify.app/blog-responsive-web.html" />
+    <meta property="og:image" content="https://rakib-hossain.netlify.app/assets/images/banner/banner-user-image-five.png" />
+    <meta property="og:image:alt" content="Rakib Hossain, Digital Marketer and Web Developer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Responsive Web Development: A Practical Guide | Rakib Hossain" />
+    <meta name="twitter:description" content="How responsive web development works: mobile-first content, flexible layouts, readable typography, responsive images, navigation, performance and testing." />
+    <meta name="twitter:image" content="https://rakib-hossain.netlify.app/assets/images/banner/banner-user-image-five.png" />
+    <meta name="theme-color" content="#0b0c10" />
+    <link href="assets/images/favicon-rh.svg" rel="icon" type="image/svg+xml" />
+    <link href="assets/css/vendor/fontawesome.css" rel="stylesheet" />
+    <link href="assets/css/plugins/swiper.css" rel="stylesheet" />
+    <link href="assets/css/plugins/odometer.css" rel="stylesheet" />
+    <link href="assets/css/vendor/animate.min.css" rel="stylesheet" />
+    <link href="assets/css/vendor/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/accessibility.css" rel="stylesheet" />
+    <link href="assets/css/phase2.css" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://rakib-hossain.netlify.app/#website",
+            "url": "https://rakib-hossain.netlify.app/",
+            "name": "Rakib Hossain",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://rakib-hossain.netlify.app/#person"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://rakib-hossain.netlify.app/blog-responsive-web.html#webpage",
+            "url": "https://rakib-hossain.netlify.app/blog-responsive-web.html",
+            "name": "Responsive Web Development: A Practical Guide | Rakib Hossain",
+            "description": "How responsive web development works: mobile-first content, flexible layouts, readable typography, responsive images, navigation, performance and testing.",
+            "isPartOf": {
+              "@id": "https://rakib-hossain.netlify.app/#website"
+            },
+            "about": {
+              "@id": "https://rakib-hossain.netlify.app/#person"
+            },
+            "breadcrumb": {
+              "@id": "https://rakib-hossain.netlify.app/#breadcrumb-blog-responsive-web-html"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://rakib-hossain.netlify.app/#person",
+            "name": "Rakib Hossain",
+            "alternateName": "F. Mahbub Hossain",
+            "url": "https://rakib-hossain.netlify.app/",
+            "image": "https://rakib-hossain.netlify.app/assets/images/banner/banner-user-image-five.png",
+            "jobTitle": "Digital Marketer & Web Developer",
+            "description": "Rakib Hossain is a Digital Marketer and Web Developer from Bangladesh helping businesses grow through SEO, paid advertising, analytics, and modern website development.",
+            "email": "mailto:Mahbubrakib695@gmail.com",
+            "address": "Bangladesh",
+            "sameAs": [
+              "https://www.facebook.com/fmhossain02",
+              "https://www.linkedin.com/in/fmahmub",
+              "https://github.com/Fmhossain01"
+            ],
+            "knowsLanguage": [
+              "bn",
+              "en"
+            ],
+            "knowsAbout": [
+              "Search Engine Optimization",
+              "Local SEO",
+              "Technical SEO",
+              "E-commerce SEO",
+              "Google Ads",
+              "Meta Ads",
+              "TikTok Ads",
+              "Conversion Rate Optimization",
+              "Google Analytics 4",
+              "Google Tag Manager",
+              "Meta Pixel",
+              "WordPress",
+              "WooCommerce",
+              "Shopify",
+              "HTML5",
+              "CSS3",
+              "JavaScript",
+              "Bootstrap",
+              "Tailwind CSS",
+              "Responsive Web Design"
+            ],
+            "alumniOf": [
+              "Mirpur University College, National University, Bangladesh"
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://rakib-hossain.netlify.app/#breadcrumb-blog-responsive-web-html",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://rakib-hossain.netlify.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Insights",
+                "item": "https://rakib-hossain.netlify.app/blog.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "A Practical Guide to Responsive Website Development",
+                "item": "https://rakib-hossain.netlify.app/blog-responsive-web.html"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="blog-details inner">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+<header
+      class="tmp-header-area-start header-one header--sticky header--transparent"
+    >
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="header-content">
+              <div class="logo">
+                <a href="index.html" aria-label="Rakib Hossain home">
+                  <img
+                    alt="Rakib Hossain logo"
+                    class="logo-dark"
+                    src="assets/images/logo/rakib-logo-light.svg"
+                    width="121"
+                    height="40"
+                    decoding="async"
+                  />
+                  <img
+                    alt="Rakib Hossain logo"
+                    class="logo-white"
+                    src="assets/images/logo/rakib-logo-dark.svg"
+                    width="121"
+                    height="40"
+                    decoding="async"
+                  />
+                </a>
+              </div>
+              <nav class="tmp-mainmenu-nav d-none d-xl-block" aria-label="Primary navigation">
+                <ul class="tmp-mainmenu">
+                  <li>
+                    <a href="index.html">Home</a>
+                  </li>
+                  <li>
+                    <a href="about.html">About</a>
+                  </li>
+                  <li class="has-dropdown">
+                    <a href="service.html"
+                      >Services
+                      <i class="fa-regular fa-chevron-down"></i>
+                    </a>
+                    <ul class="submenu">
+                      <li><a href="service.html">All Services</a></li>
+                      <li>
+                        <a href="service-details.html">Service Details</a>
+                      </li>
+                      <li><a href="service.html#pricing">Pricing &amp; Bundles</a></li>
+                      <li><a href="service.html#package-builder">Package Builder</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-dropdown">
+                    <a href="project.html"
+                      >Projects
+                      <i class="fa-regular fa-chevron-down"></i>
+                    </a>
+                    <ul class="submenu">
+                      <li><a href="project.html">All Projects</a></li>
+                      <li>
+                        <a href="project-style-two.html">Project Gallery</a>
+                      </li>
+                      <li>
+                        <a href="project-style-three.html">Project Showcase</a>
+                      </li>
+                      <li>
+                        <a href="project-details.html">Case Study</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-dropdown">
+                    <a href="blog.html"
+                      >Blog
+                      <i class="fa-regular fa-chevron-down"></i>
+                    </a>
+                    <ul class="submenu">
+                      <li><a href="blog.html">All Articles</a></li>
+                      <li><a href="blog-col-4.html">Articles Grid</a></li>
+                      <li><a href="blog-details.html">Latest Article</a></li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a href="contact.html">Contact</a>
+                  </li>
+                </ul>
+              </nav>
+              <div class="tmp-header-right">
+                <div class="social-share-wrapper d-none d-md-block">
+                  <div class="social-link">
+                <a
+                  href="https://www.linkedin.com/in/fmahmub"
+                  aria-label="LinkedIn profile"
+                  target="_blank"
+                  rel="me noopener"
+                  ><i class="fa-brands fa-linkedin-in"></i
+                ></a>
+                <a
+                  href="https://github.com/Fmhossain01"
+                  aria-label="GitHub profile"
+                  target="_blank"
+                  rel="me noopener"
+                  ><i class="fa-brands fa-github"></i
+                ></a>
+                <a href="mailto:Mahbubrakib695@gmail.com" aria-label="Send email"
+                  ><i class="fa-solid fa-envelope"></i
+                ></a>
+                <a
+                  href="https://www.facebook.com/fmhossain02"
+                  aria-label="Facebook profile"
+                  target="_blank"
+                  rel="me noopener"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+                  </div>
+                </div>
+                <div class="actions-area">
+                  <div class="tmp-side-collups-area d-none d-xl-block">
+                    <button
+                      type="button"
+                      aria-label="Open menu"
+                      class="tmp-menu-bars tmp_button_active"
+                    >
+                      <i class="fa-regular fa-bars-staggered"></i>
+                    </button>
+                  </div>
+                  <div class="tmp-side-collups-area d-block d-xl-none">
+                    <button
+                      type="button"
+                      aria-label="Open menu"
+                      class="tmp-menu-bars humberger_menu_active"
+                    >
+                      <i class="fa-regular fa-bars-staggered"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="d-none d-xl-block">
+      <div class="tmp-sidebar-area tmp_side_bar">
+        <div class="inner">
+          <div class="top-area">
+            <a class="logo" href="index.html" aria-label="Rakib Hossain home">
+              <img
+                alt="Rakib Hossain logo"
+                class="logo-dark"
+                src="assets/images/logo/rakib-logo-light.svg"
+                width="121"
+                height="40"
+                decoding="async"
+              />
+              <img
+                alt="Rakib Hossain logo"
+                class="logo-white"
+                src="assets/images/logo/rakib-logo-dark.svg"
+                width="121"
+                height="40"
+                decoding="async"
+              />
+            </a>
+            <div class="close-icon-area">
+              <button
+                type="button"
+                aria-label="Close menu"
+                class="tmp-round-action-btn close_side_menu_active"
+              >
+                <i class="fa-sharp fa-light fa-xmark"></i>
+              </button>
+            </div>
+          </div>
+          <div class="content-wrapper">
+            <div class="image-area-feature">
+              <a href="about.html" aria-label="About Rakib Hossain">
+                <img
+                  alt="Rakib Hossain, Digital Marketer and Web Developer"
+                  src="assets/images/banner/banner-user-image-five.png"
+                  width="340"
+                  height="196"
+                  style="width: 100%; height: 196px; object-fit: cover; object-position: center 16%"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+            </div>
+            <h2 class="title mt--30" style="font-size: var(--h5)">
+              Building Digital Experiences. Driving Business Growth.
+            </h2>
+            <p class="disc">
+              I am Rakib Hossain, a Digital Marketer and Web Developer from
+              Bangladesh. I help businesses improve their online presence
+              through SEO, paid advertising, analytics, and modern website
+              development.
+            </p>
+            <div class="short-contact-area">
+              <div class="single-contact">
+                <i class="fa-solid fa-briefcase"></i>
+                <div class="information tmp-link-animation">
+                  <span>Available For</span>
+                  <span class="number">Remote &amp; International Clients</span>
+                </div>
+              </div>
+              <div class="single-contact">
+                <i class="fa-solid fa-envelope"></i>
+                <div class="information tmp-link-animation">
+                  <span>Mail Me</span>
+                  <a class="number" href="mailto:Mahbubrakib695@gmail.com">Mahbubrakib695@gmail.com</a>
+                </div>
+              </div>
+              <div class="single-contact">
+                <i class="fa-solid fa-location-crosshairs"></i>
+                <div class="information tmp-link-animation">
+                  <span>Based In</span>
+                  <span class="number">Bangladesh</span>
+                </div>
+              </div>
+            </div>
+            <div class="social-wrapper mt--20">
+              <span class="subtitle">Find me on</span>
+              <div class="social-link">
+                <a
+                  href="https://www.linkedin.com/in/fmahmub"
+                  aria-label="LinkedIn profile"
+                  target="_blank"
+                  rel="me noopener"
+                  ><i class="fa-brands fa-linkedin-in"></i
+                ></a>
+                <a
+                  href="https://github.com/Fmhossain01"
+                  aria-label="GitHub profile"
+                  target="_blank"
+                  rel="me noopener"
+                  ><i class="fa-brands fa-github"></i
+                ></a>
+                <a href="mailto:Mahbubrakib695@gmail.com" aria-label="Send email"
+                  ><i class="fa-solid fa-envelope"></i
+                ></a>
+                <a
+                  href="https://www.facebook.com/fmhossain02"
+                  aria-label="Facebook profile"
+                  target="_blank"
+                  rel="me noopener"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a
+        class="overlay_close_side_menu close_side_menu_active"
+        aria-label="Close menu"
+        href="javascript:void(0);"
+      ></a>
+    </div>
+    <div class="d-block d-xl-none">
+      <div class="tmp-popup-mobile-menu">
+        <div class="inner">
+          <div class="header-top">
+            <div class="logo">
+              <a class="logo-area" href="index.html" aria-label="Rakib Hossain home">
+                <img
+                  alt="Rakib Hossain logo"
+                  class="logo-dark"
+                  src="assets/images/logo/rakib-logo-light.svg"
+                  width="121"
+                  height="40"
+                  decoding="async"
+                />
+                <img
+                  alt="Rakib Hossain logo"
+                  class="logo-white"
+                  src="assets/images/logo/rakib-logo-dark.svg"
+                  width="121"
+                  height="40"
+                  decoding="async"
+                />
+              </a>
+            </div>
+            <div class="close-menu">
+              <button
+                type="button"
+                aria-label="Close menu"
+                class="close-button tmp-round-action-btn"
+              >
+                <i class="fa-sharp fa-light fa-xmark"></i>
+              </button>
+            </div>
+          </div>
+          <ul class="tmp-mainmenu">
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="about.html">About</a>
+            </li>
+            <li class="has-dropdown">
+              <a href="service.html"
+                >Services
+                <i class="fa-regular fa-chevron-down"></i>
+              </a>
+              <ul class="submenu">
+                <li><a href="service.html">All Services</a></li>
+                <li><a href="service-details.html">Service Details</a></li>
+                <li><a href="service.html#pricing">Pricing &amp; Bundles</a></li>
+                <li><a href="service.html#package-builder">Package Builder</a></li>
+              </ul>
+            </li>
+            <li class="has-dropdown">
+              <a href="project.html"
+                >Projects
+                <i class="fa-regular fa-chevron-down"></i>
+              </a>
+              <ul class="submenu">
+                <li><a href="project.html">All Projects</a></li>
+                <li><a href="project-style-two.html">Project Gallery</a></li>
+                <li><a href="project-style-three.html">Project Showcase</a></li>
+                <li><a href="project-details.html">Case Study</a></li>
+              </ul>
+            </li>
+            <li class="has-dropdown">
+              <a href="blog.html"
+                >Blog
+                <i class="fa-regular fa-chevron-down"></i>
+              </a>
+              <ul class="submenu">
+                <li><a href="blog.html">All Articles</a></li>
+                <li><a href="blog-col-4.html">Articles Grid</a></li>
+                <li><a href="blog-details.html">Latest Article</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <div class="social-wrapper mt--40">
+            <span class="subtitle">Find me on</span>
+            <div class="social-link">
+                <a
+                  href="https://www.linkedin.com/in/fmahmub"
+                  aria-label="LinkedIn profile"
+                  target="_blank"
+                  rel="me noopener"
+                  ><i class="fa-brands fa-linkedin-in"></i
+                ></a>
+                <a
+                  href="https://github.com/Fmhossain01"
+                  aria-label="GitHub profile"
+                  target="_blank"
+                  rel="me noopener"
+                  ><i class="fa-brands fa-github"></i
+                ></a>
+                <a href="mailto:Mahbubrakib695@gmail.com" aria-label="Send email"
+                  ><i class="fa-solid fa-envelope"></i
+                ></a>
+                <a
+                  href="https://www.facebook.com/fmhossain02"
+                  aria-label="Facebook profile"
+                  target="_blank"
+                  rel="me noopener"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <main id="main-content" tabindex="-1">
+    <!-- Breadcrumb Area Start -->
+    <div class="breadcrumb-area breadcrumb-bg">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="breadcrumb-inner text-center">
+              <div class="title split-collab">Insights</div>
+              <ul class="page-list">
+              <li class="tmp-breadcrumb-item"><a href="index.html">Home</a></li>
+              <li class="icon"><i class="fa-solid fa-angle-right"></i></li>
+              <li class="tmp-breadcrumb-item"><a href="blog.html">Insights</a></li>
+              <li class="icon"><i class="fa-solid fa-angle-right"></i></li>
+              <li class="tmp-breadcrumb-item active" aria-current="page">Article</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Breadcrumb Area End -->
+
+    <div class="blog-classic-area-wrapper tmp-section-gap">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <article class="blog-details-left-area">
+              <div class="thumbnail-top">
+                <img src="assets/images/blog/blog-img-3.jpg" alt="Web developer working on a responsive website layout" width="1600" height="900" fetchpriority="high" decoding="async" />
+              </div>
+              <div class="blog-details-discription">
+                <div class="blog-classic-tag">
+                  <p class="title">By <a href="about.html">Rakib Hossain</a></p>
+                  <ul>
+                    <li>
+                      <div class="tag-wrap">
+                        <i class="fa-solid fa-tag"></i>
+                        <p class="tag-title">Web Development</p>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="tag-wrap">
+                        <i class="fa-regular fa-folder-open"></i>
+                        <p class="tag-title">Guide</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <h1 class="title split-collab">A Practical Guide to Responsive Website Development</h1>
+                <p class="disc">People now reach business websites from phones, tablets, laptops and large monitors, often on slow or unstable connections. A responsive website adapts its layout and content to the screen instead of forcing visitors to pinch and zoom. Good responsive development starts with structure, not decoration.</p>
+                <p class="disc">Begin with content priority. Decide what a visitor needs first on a small screen: the main value proposition, the primary action, essential navigation and the most important proof. Then let the layout expand as more space becomes available. This mobile-first thinking keeps the page focused and prevents desktop clutter from being squeezed into a narrow column.</p>
+              </div>
+              <div class="quote-area-blog-details">
+                <p class="disc">Responsive design is not just shrinking a desktop page; it is deciding what matters most on every screen.</p>
+                <p class="author">Rakib Hossain</p>
+                <span aria-hidden="true"><i class="fa-solid fa-quote-right"></i></span>
+              </div>
+              <div class="blog-details-discription">
+                <h2 class="title split-collab">Building a Page That Stays Usable</h2>
+                <p class="disc">Layout, typography, images and performance work together. A page is only responsive when all of them hold up on a real device.</p>
+                <div class="our-portfolio-swiper">
+                  <div class="blog-details-swiper">
+                    <div class="our-portfoli-swiper-card">
+                      <div class="card-left-content">
+                                                <p class="disc">Use flexible containers, fluid grids and sensible breakpoints. CSS Grid and Flexbox make it easier to rearrange cards and sections, while frameworks such as Bootstrap or Tailwind CSS speed up consistent spacing and responsive utilities. Avoid fixed pixel widths on major wrappers, and check that buttons and tap targets stay comfortably sized on touch screens.</p>
+                                                <p class="disc">Pay close attention to text and media. Keep line lengths readable, scale headings with viewport-aware rules and never let text overflow its container. Use compressed image formats, set width and height attributes to reduce layout shift, and let images scale within their wrappers. Decorative images should not compete with the content.</p>
+                                                <p class="disc">Finally, test and optimize. Check navigation, forms, tables and embedded content at several widths, then measure loading performance. Large scripts, uncompressed images and unnecessary plugins slow down the experience, especially on mobile data. A responsive site should be easy to read, quick to act on and consistent with the SEO structure of the page.</p>
+                      </div>
+                      <div class="card-right-content">
+                        <img src="assets/images/projects-details/project-detials-swiper-img-1.jpg" alt="Laptop workspace used for responsive web development" loading="lazy" decoding="async" />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="our-portfolio-swiper-btn-wrap">
+                    <a href="blog-meta-ads.html" class="prev-btn" aria-label="Previous post: Building Better Meta Ads Campaigns">
+                      <div class="tmp-arrow-btn"><i class="fa-solid fa-arrow-left"></i></div>
+                      <div class="btn-content">
+                        <span class="para">Previous post</span>
+                        <p class="title">Building Better Meta Ads Campaigns</p>
+                      </div>
+                    </a>
+                    <a href="blog-details.html" class="next-btn" aria-label="Next post: Why Local SEO Matters for Small Businesses">
+                      <div class="btn-content">
+                        <span class="para">Next post</span>
+                        <p class="title">Why Local SEO Matters for Small Businesses</p>
+                      </div>
+                      <div class="tmp-arrow-btn"><i class="fa-solid fa-arrow-right"></i></div>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="blog-details-navigation">
+                  <div class="navigation-tags">
+                    <h3 class="tag-title">Keyword:</h3>
+                    <ul>
+                                      <li>
+                                        <p class="tag"><a href="blog-col-4.html?q=HTML5">HTML5</a></p>
+                                      </li>
+                                      <li>
+                                        <p class="tag"><a href="blog-col-4.html?q=CSS3">CSS3</a></p>
+                                      </li>
+                                      <li>
+                                        <p class="tag"><a href="blog-col-4.html?q=Responsive%20Web%20Design">Responsive Web Design</a></p>
+                                      </li>
+                    </ul>
+                  </div>
+                  <div class="social-link footer">
+                    <a href="https://www.linkedin.com/in/fmahmub" aria-label="LinkedIn profile" target="_blank" rel="me noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Fmhossain01" aria-label="GitHub profile" target="_blank" rel="me noopener"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:Mahbubrakib695@gmail.com" aria-label="Send email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://www.facebook.com/fmhossain02" aria-label="Facebook profile" target="_blank" rel="me noopener"><i class="fa-brands fa-facebook-f"></i></a>
+                  </div>
+                </div>
+
+                <!-- Discussion note (comments are not published without a moderation system) -->
+                <div class="comment-area-main-wrapper mt--30">
+                  <h2 class="title">Discussion</h2>
+                  <p class="disc">
+                    Comments are not enabled on this site. If you have a question about this guide or want to discuss how it applies to your business, use the form below or email <a href="mailto:Mahbubrakib695@gmail.com">Mahbubrakib695@gmail.com</a>.
+                  </p>
+                </div>
+                <!-- Comment Area Main Wrapper End -->
+
+                <!-- Blog Details Form Wrapper Start -->
+                <div class="blog-details-form-wrapper tmponhover">
+                  <h2 class="title">Have a question about this guide?</h2>
+                  <span class="subtitle">Send a question or note through the form below. Your message is delivered using the site&rsquo;s Netlify form and is not published automatically.</span>
+                  <form class="blog-details-form" name="article-question" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="company">
+                    <input type="hidden" name="form-name" value="article-question" />
+                    <input type="hidden" name="article" value="A Practical Guide to Responsive Website Development" />
+                    <p hidden>
+                      <label>Do not fill this out if you are human: <input name="company" tabindex="-1" autocomplete="off" /></label>
+                    </p>
+                    <div class="single-input">
+                      <label for="comment-name">Your Name</label>
+                      <input id="comment-name" name="name" type="text" placeholder="Name" autocomplete="name" required />
+                    </div>
+                    <div class="single-input">
+                      <label for="comment-email">Your Email</label>
+                      <input id="comment-email" name="email" type="email" placeholder="Email" autocomplete="email" required />
+                    </div>
+                    <label for="comment-message">Message</label>
+                    <textarea id="comment-message" name="message" placeholder="Your question or message..." required></textarea>
+                    <div class="blog-submit-btn mt--40">
+                      <div class="tmp-button-here">
+                        <button type="submit" class="tmp-btn hover-icon-reverse radius-round w-100">
+                          <span class="icon-reverse-wrapper">
+                            <span class="btn-text">Submit Question</span>
+                            <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                            <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                          </span>
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+                <!-- Blog Details Form Wrapper End -->
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-4">
+                    <div class="tmp-sidebar">
+                      <div class="signle-side-bar search-area tmponhover">
+                        <div class="body">
+                          <form class="search-area" action="blog-col-4.html" method="get" role="search">
+                            <input type="search" name="q" placeholder="Search articles" aria-label="Search articles" required />
+                            <button type="submit" aria-label="Submit article search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                          </form>
+                        </div>
+                      </div>
+                      <div class="signle-side-bar recent-post-area tmponhover">
+                        <div class="header">
+                          <h3 class="title">Recent Posts</h3>
+                        </div>
+                        <div class="body">
+                                <a href="blog-details.html" class="single-post">
+                                  <span class="single-post-left">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                    <span class="post-title">Why Local SEO Matters for Small Businesses</span>
+                                  </span>
+                                  <span class="post-num">(01)</span>
+                                </a>
+                                <a href="blog-meta-ads.html" class="single-post">
+                                  <span class="single-post-left">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                    <span class="post-title">Building Better Meta Ads Campaigns</span>
+                                  </span>
+                                  <span class="post-num">(02)</span>
+                                </a>
+                                <a href="blog-responsive-web.html" class="single-post">
+                                  <span class="single-post-left">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                    <span class="post-title">A Practical Guide to Responsive Website Development</span>
+                                  </span>
+                                  <span class="post-num">(03)</span>
+                                </a>
+                        </div>
+                      </div>
+                      <div class="signle-side-bar recent-post-area tmponhover">
+                        <div class="header">
+                          <h3 class="title">Latest Insights</h3>
+                        </div>
+                        <div class="body">
+                                <div class="single-post-card tmp-hover-link">
+                                  <div class="single-post-card-img">
+                                    <img src="assets/images/blog/single-post-card-img-1.png" alt="Workspace with a laptop, coffee and notebook" width="100" height="100" loading="lazy" decoding="async" />
+                                  </div>
+                                  <div class="single-post-right">
+                                    <div class="single-post-top">
+                                      <i class="fa-regular fa-folder-open"></i>
+                                      <p class="post-title">SEO & Local Search</p>
+                                    </div>
+                                    <h3 class="post-title"><a class="link" href="blog-details.html">Why Local SEO Matters for Small Businesses</a></h3>
+                                  </div>
+                                </div>
+                                <div class="single-post-card tmp-hover-link">
+                                  <div class="single-post-card-img">
+                                    <img src="assets/images/blog/single-post-card-img-2.png" alt="Takeaway coffee cup on a desk" width="100" height="100" loading="lazy" decoding="async" />
+                                  </div>
+                                  <div class="single-post-right">
+                                    <div class="single-post-top">
+                                      <i class="fa-regular fa-folder-open"></i>
+                                      <p class="post-title">Paid Social</p>
+                                    </div>
+                                    <h3 class="post-title"><a class="link" href="blog-meta-ads.html">Building Better Meta Ads Campaigns</a></h3>
+                                  </div>
+                                </div>
+                                <div class="single-post-card tmp-hover-link">
+                                  <div class="single-post-card-img">
+                                    <img src="assets/images/blog/single-post-card-img-3.png" alt="Notebook, headphones and laptop on a desk" width="100" height="100" loading="lazy" decoding="async" />
+                                  </div>
+                                  <div class="single-post-right">
+                                    <div class="single-post-top">
+                                      <i class="fa-regular fa-folder-open"></i>
+                                      <p class="post-title">Web Development</p>
+                                    </div>
+                                    <h3 class="post-title"><a class="link" href="blog-responsive-web.html">A Practical Guide to Responsive Website Development</a></h3>
+                                  </div>
+                                </div>
+                        </div>
+                      </div>
+                      <div class="signle-side-bar tmponhover">
+                        <div class="header">
+                          <h3 class="title">About Me</h3>
+                        </div>
+                        <div class="body">
+                          <div class="about-me-details">
+                            <div class="about-me-details-head">
+                              <div class="about-me-img">
+                                <img src="assets/images/banner/banner-user-image-five.png" alt="Rakib Hossain, Digital Marketer and Web Developer" width="150" height="186" loading="lazy" decoding="async" />
+                              </div>
+                              <div class="about-me-right-content">
+                                <h3 class="title">Rakib Hossain</h3>
+                                <p class="para">Digital Marketer &amp; Web Developer</p>
+                                <div class="social-link">
+                                  <a href="https://www.linkedin.com/in/fmahmub" aria-label="LinkedIn profile" target="_blank" rel="me noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+                                  <a href="https://github.com/Fmhossain01" aria-label="GitHub profile" target="_blank" rel="me noopener"><i class="fa-brands fa-github"></i></a>
+                                  <a href="mailto:Mahbubrakib695@gmail.com" aria-label="Send email"><i class="fa-solid fa-envelope"></i></a>
+                                  <a href="https://www.facebook.com/fmhossain02" aria-label="Facebook profile" target="_blank" rel="me noopener"><i class="fa-brands fa-facebook-f"></i></a>
+                                </div>
+                              </div>
+                            </div>
+                            <p class="about-me-para">
+                              I&rsquo;m Rakib Hossain from Bangladesh. I help businesses grow through SEO, paid advertising, analytics and practical website development. <a href="about.html">Learn more about me</a>.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="signle-side-bar tmponhover">
+                        <div class="header">
+                          <h3 class="title">Tags</h3>
+                        </div>
+                        <div class="body">
+                          <div class="tags-wrapper">
+                                <a href="blog-details.html" class="tag-link">SEO</a>
+                                <a href="blog-details.html" class="tag-link">Local SEO</a>
+                                <a href="service-details.html#seo" class="tag-link">Google Business Profile</a>
+                                <a href="blog-meta-ads.html" class="tag-link">Meta Ads</a>
+                                <a href="service-details.html#performance-marketing" class="tag-link">Google Ads</a>
+                                <a href="service-details.html#analytics" class="tag-link">GA4 & GTM</a>
+                                <a href="blog-responsive-web.html" class="tag-link">Web Development</a>
+                                <a href="blog-responsive-web.html" class="tag-link">Responsive Design</a>
+                                <a href="service-details.html#wordpress-shopify" class="tag-link">WordPress</a>
+                                <a href="service-details.html#wordpress-shopify" class="tag-link">WooCommerce</a>
+                                <a href="service-details.html#wordpress-shopify" class="tag-link">Shopify</a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </main>
+    <footer class="footer-area footer-style-one-wrapper tmp-section-gap">
+      <div class="container">
+        <div class="footer-main footer-style-one">
+          <div class="row g-5">
+            <div class="col-lg-5 col-md-6">
+              <div class="single-footer-wrapper border-right mr--20">
+                <div class="logo">
+                  <a href="index.html" aria-label="Rakib Hossain home">
+                    <img
+                      alt="Rakib Hossain logo"
+                      src="assets/images/logo/rakib-logo-light.svg"
+                      width="121"
+                      height="40"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </a>
+                </div>
+                <p class="description">
+                  Let&rsquo;s Build Your <br />
+                  Digital Presence
+                </p>
+                <form
+                  name="newsletter"
+                  method="POST"
+                  action="/thank-you.html"
+                  data-netlify="true"
+                  netlify-honeypot="company"
+                  class="newsletter-form-1 mt--40"
+                >
+                  <input type="hidden" name="form-name" value="newsletter" />
+                  <p hidden>
+                    <label>Do not fill this out if you are human: <input name="company" tabindex="-1" autocomplete="off" /></label>
+                  </p>
+                  <input
+                    placeholder="Email Address"
+                    type="email"
+                    name="email"
+                    aria-label="Email address for newsletter"
+                    autocomplete="email"
+                    required
+                  />
+                  <button
+                    type="submit"
+                    class="form-icon"
+                    aria-label="Subscribe to newsletter"
+                    style="background: none; border: 0; padding: 0"
+                  >
+                    <i class="fa-regular fa-envelope"></i>
+                  </button>
+                </form>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="single-footer-wrapper quick-link-wrap">
+                <h2 class="ft-title">Quick Link</h2>
+                <ul class="ft-link tmp-link-animation">
+                  <li><a href="about.html">About Me</a></li>
+                  <li><a href="service.html">My Services</a></li>
+                  <li><a href="project.html">My Projects</a></li>
+                  <li><a href="blog.html">Insights</a></li>
+                  <li><a href="contact.html">Work With Me</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <div class="single-footer-wrapper contact-wrap">
+                <h2 class="ft-title">Contact</h2>
+                <ul class="ft-link tmp-link-animation">
+                  <li>
+                    <span class="ft-icon"
+                      ><i class="fa-solid fa-envelope"></i></span
+                    ><a href="mailto:Mahbubrakib695@gmail.com">Mahbubrakib695@gmail.com</a>
+                  </li>
+                  <li>
+                    <span class="ft-icon"
+                      ><i class="fa-solid fa-location-dot"></i></span
+                    >Bangladesh &middot; Available for remote work
+                  </li>
+                </ul>
+                <div class="social-link footer">
+                <a
+                  href="https://www.linkedin.com/in/fmahmub"
+                  aria-label="LinkedIn profile"
+                  target="_blank"
+                  rel="me noopener"
+                  ><i class="fa-brands fa-linkedin-in"></i
+                ></a>
+                <a
+                  href="https://github.com/Fmhossain01"
+                  aria-label="GitHub profile"
+                  target="_blank"
+                  rel="me noopener"
+                  ><i class="fa-brands fa-github"></i
+                ></a>
+                <a href="mailto:Mahbubrakib695@gmail.com" aria-label="Send email"
+                  ><i class="fa-solid fa-envelope"></i
+                ></a>
+                <a
+                  href="https://www.facebook.com/fmhossain02"
+                  aria-label="Facebook profile"
+                  target="_blank"
+                  rel="me noopener"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bg-img">
+        <img
+          alt=""
+          src="assets/images/footer/footer-bg-img.png"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    </footer>
+    <div class="copyright-area-one">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="main-wrapper">
+              <p class="copy-right-para">
+                &copy; 2026 Rakib Hossain | All Rights Reserved
+              </p>
+              <ul>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="blog.html">Insights</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ready-chatting-option tmp-ready-chat">
+      <input id="click" type="checkbox" aria-label="Open message form" />
+      <label for="click">
+        <i class="fab fa-facebook-messenger"></i>
+        <i class="fas fa-times"></i>
+      </label>
+      <div class="wrapper">
+        <div class="head-text">Send Me a Message</div>
+        <div class="chat-box">
+          <div class="desc-text">
+            Share a few details about your project and I will reply by email.
+          </div>
+          <form
+            name="quick-message"
+            method="POST"
+            action="/thank-you.html"
+            data-netlify="true"
+            netlify-honeypot="company"
+          >
+            <input type="hidden" name="form-name" value="quick-message" />
+            <p hidden>
+              <label>Do not fill this out if you are human: <input name="company" tabindex="-1" autocomplete="off" /></label>
+            </p>
+            <div class="field">
+              <input
+                class="input-field"
+                name="name"
+                aria-label="Your name"
+                placeholder="Your Name"
+                autocomplete="name"
+                required
+                type="text"
+              />
+            </div>
+            <div class="field">
+              <input
+                class="input-field"
+                name="email"
+                aria-label="Your email"
+                placeholder="Your Email"
+                autocomplete="email"
+                required
+                type="email"
+              />
+            </div>
+            <div class="field textarea">
+              <textarea
+                class="input-field"
+                name="message"
+                aria-label="Your message"
+                placeholder="Your Message"
+                required
+              ></textarea>
+            </div>
+            <div class="field">
+              <button type="submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="scrollToTop" style="display: block">
+      <div class="arrowUp" aria-hidden="true">
+        <i class="fa-light fa-arrow-up"></i>
+      </div>
+      <div class="water" style="transform: translate(0px, 87%)">
+        <svg class="water_wave water_wave_back" viewBox="0 0 560 20" aria-hidden="true">
+          <use xlink:href="#wave"></use>
+        </svg>
+        <svg class="water_wave water_wave_front" viewBox="0 0 560 20" aria-hidden="true">
+          <use xlink:href="#wave"></use>
+        </svg>
+        <svg
+          style="display: none"
+          version="1.1"
+          viewBox="0 0 560 20"
+          xmlns="http://www.w3.org/2000/svg"
+          xmlns:xlink="http://www.w3.org/1999/xlink"
+        >
+          <symbol id="wave">
+            <path d="M420,20c21.5-0.4,38.8-2.5,51.1-4.5c13.4-2.2,26.5-5.2,27.3-5.4C514,6.5,518,4.7,528.5,2.7c7.1-1.3,17.9-2.8,31.5-2.7c0,0,0,0,0,0v20H420z" fill="#"></path>
+            <path d="M420,20c-21.5-0.4-38.8-2.5-51.1-4.5c-13.4-2.2-26.5-5.2-27.3-5.4C326,6.5,322,4.7,311.5,2.7C304.3,1.4,293.6-0.1,280,0c0,0,0,0,0,0v20H420z" fill="#"></path>
+            <path d="M140,20c21.5-0.4,38.8-2.5,51.1-4.5c13.4-2.2,26.5-5.2,27.3-5.4C234,6.5,238,4.7,248.5,2.7c7.1-1.3,17.9-2.8,31.5-2.7c0,0,0,0,0,0v20H140z" fill="#"></path>
+            <path d="M140,20c-21.5-0.4-38.8-2.5-51.1-4.5c-13.4-2.2-26.5-5.2-27.3-5.4C46,6.5,42,4.7,31.5,2.7C24.3,1.4,13.6-0.1,0,0c0,0,0,0,0,0l0,20H140z" fill="#"></path>
+          </symbol>
+        </svg>
+      </div>
+    </div>
+    <script src="assets/js/vendor/jquery.js"></script>
+    <script src="assets/js/vendor/jquery-ui.min.js"></script>
+    <script src="assets/js/vendor/waypoints.min.js"></script>
+    <script src="assets/js/plugins/odometer.js"></script>
+    <script src="assets/js/vendor/appear.js"></script>
+    <script src="assets/js/vendor/jquery-one-page-nav.js"></script>
+    <script src="assets/js/plugins/swiper.js"></script>
+    <script src="assets/js/plugins/gsap.js"></script>
+    <script src="assets/js/plugins/splittext.js"></script>
+    <script src="assets/js/plugins/scrolltigger.js"></script>
+    <script src="assets/js/plugins/scrolltoplugins.js"></script>
+    <script src="assets/js/plugins/smoothscroll.js"></script>
+    <script src="assets/js/vendor/bootstrap.min.js"></script>
+    <script src="assets/js/vendor/waw.js"></script>
+    <script src="assets/js/plugins/isotop.js"></script>
+    <script src="assets/js/plugins/animation.js"></script>
+    <script src="assets/js/vendor/backtop.js"></script>
+    <script src="assets/js/plugins/text-type.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

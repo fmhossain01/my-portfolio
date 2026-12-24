@@ -1,0 +1,31 @@
+/* Accessibility helpers (additive; does not alter the template design). */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -120px;
+  z-index: 10000;
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  background: #0b0c10;
+  color: #ffffff;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  transition: top 0.2s ease;
+}
+
+.skip-link:hover,
+.skip-link:focus {
+  top: 16px;
+  color: #ffffff;
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+main:focus {
+  outline: none;
+}

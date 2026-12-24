@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /index-05.html
+Disallow: /thank-you.html
+Disallow: /index%20demo/
+
+Sitemap: https://rakib-hossain.netlify.app/sitemap.xml

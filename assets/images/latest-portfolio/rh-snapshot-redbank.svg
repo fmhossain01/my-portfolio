@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-label="Redbank Digital (Australia)">
+  <defs>
+    <linearGradient id="pbg-rh-snapshot-redbank" x1="0" y1="0" x2="1600" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b0c12"/><stop offset=".6" stop-color="#12141f"/><stop offset="1" stop-color="#1a0b16"/>
+    </linearGradient>
+    <radialGradient id="pglow-rh-snapshot-redbank" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 80) rotate(35) scale(620 460)">
+      <stop stop-color="#4C6FFF" stop-opacity=".35"/><stop offset="1" stop-color="#4C6FFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pgrid-rh-snapshot-redbank" width="70" height="70" patternUnits="userSpaceOnUse">
+      <path d="M70 0H0V70" fill="none" stroke="#ffffff" stroke-opacity=".04" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="pbar-rh-snapshot-redbank" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#4C6FFF"/><stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#pbg-rh-snapshot-redbank)"/>
+  <rect width="1600" height="1200" fill="url(#pglow-rh-snapshot-redbank)"/>
+  <rect width="1600" height="1200" fill="url(#pgrid-rh-snapshot-redbank)"/>
+
+  <g transform="translate(110 100)">
+    <rect x="0" y="0" width="480" height="52" rx="26" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".16" stroke-width="2"/>
+    <circle cx="34" cy="26" r="8" fill="#4C6FFF"/>
+    <text x="56" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="2.6" fill="#cfd3e0">ORGANIC GROWTH CASE STUDY</text>
+  </g>
+  <text x="110" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="70" font-weight="800" letter-spacing="-1.5" fill="#ffffff">Redbank Digital (Australia)</text>
+  <rect x="110" y="318" width="110" height="9" rx="4.5" fill="url(#pbar-rh-snapshot-redbank)"/>
+  
+    <g transform="translate(110 520)">
+      <rect x="0" y="0" width="440" height="230" rx="28" fill="#151827" stroke="#2a2f43" stroke-width="3"/>
+      <rect x="34" y="34" width="72" height="10" rx="5" fill="#4C6FFF"/>
+      <text x="34" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="82" font-weight="800" fill="#ffffff" letter-spacing="-2">22</text>
+      <text x="34" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="500" fill="#aeb4c6">Organic visits at the start</text>
+    </g>
+    <g transform="translate(590 520)">
+      <rect x="0" y="0" width="440" height="230" rx="28" fill="#151827" stroke="#2a2f43" stroke-width="3"/>
+      <rect x="34" y="34" width="72" height="10" rx="5" fill="#A855F7"/>
+      <text x="34" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="82" font-weight="800" fill="#ffffff" letter-spacing="-2">2.9K</text>
+      <text x="34" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="500" fill="#aeb4c6">Organic visits after 42 days</text>
+    </g>
+    <g transform="translate(1070 520)">
+      <rect x="0" y="0" width="440" height="230" rx="28" fill="#151827" stroke="#2a2f43" stroke-width="3"/>
+      <rect x="34" y="34" width="72" height="10" rx="5" fill="#4C6FFF"/>
+      <text x="34" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="82" font-weight="800" fill="#ffffff" letter-spacing="-2">42 days</text>
+      <text x="34" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="500" fill="#aeb4c6">Reporting period</text>
+    </g>
+  
+  
+  <g transform="translate(110 1070)">
+    <rect x="0" y="0" width="1380" height="86" rx="22" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+    <circle cx="46" cy="43" r="15" fill="none" stroke="#4C6FFF" stroke-width="4"/>
+    <text x="46" y="50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#4C6FFF">i</text>
+    <text x="84" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="500" fill="#c7ccda">Organic visits grew from 22 to 2.9K in 42 days. Not a guarantee of future results.</text>
+  </g>
+  <g transform="translate(1270 110)">
+    <rect x="0" y="0" width="220" height="66" rx="33" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+    <circle cx="42" cy="33" r="15" fill="url(#pbar-rh-snapshot-redbank)"/>
+    <text x="70" y="41" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" fill="#e7e9f2">Rakib Hossain</text>
+  </g>
+</svg>
